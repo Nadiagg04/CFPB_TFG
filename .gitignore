@@ -1,0 +1,22 @@
+# Datos locales
+/data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Bases de datos y archivos pesados
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Archivos temporales
+*.tmp
+.DS_Store
+Thumbs.db
